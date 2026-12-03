@@ -12,11 +12,19 @@ export default function BackToTop({ label }: { label: string }) {
 
   useEffect(() => {
     let raf = 0;
+    // Footer sudah punya tautan "Kembali ke atas" — tombol mengambang disembunyikan di sana supaya tidak menutupi teks.
+    let atFooter = false;
+    const footer = document.querySelector("footer");
+    const io = new IntersectionObserver(([e]) => {
+      atFooter = e.isIntersecting;
+      onScroll();
+    });
+    if (footer) io.observe(footer);
     const update = () => {
       raf = 0;
       const max = document.documentElement.scrollHeight - window.innerHeight;
       const y = window.scrollY;
-      setVisible(y > window.innerHeight * 0.9);
+      setVisible(y > window.innerHeight * 0.9 && !atFooter);
       ring.current?.style.setProperty("stroke-dashoffset", String(1 - (max > 0 ? y / max : 0)));
     };
     const onScroll = () => {
@@ -27,6 +35,7 @@ export default function BackToTop({ label }: { label: string }) {
     window.addEventListener("resize", onScroll);
     return () => {
       cancelAnimationFrame(raf);
+      io.disconnect();
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", onScroll);
     };

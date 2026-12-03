@@ -287,8 +287,8 @@ p {
 }
 
 .cinema .icon-btn {
-  background: rgb(6 11 28 / 0.45);
-  backdrop-filter: blur(6px);
+  /* Tanpa backdrop-filter: blur di atas video yang sedang main memaksa komposit ulang tiap frame (berat di HP). */
+  background: rgb(6 11 28 / 0.62);
 }
 
 /* ══ Intro: konstruksi logo dengan garis blueprint (acuan: intro McLaren) ══ */
@@ -380,9 +380,16 @@ p {
 }
 
 .site-header[data-solid="true"] {
-  background: color-mix(in srgb, var(--canvas) 88%, transparent);
-  backdrop-filter: blur(14px) saturate(1.2);
+  background: color-mix(in srgb, var(--canvas) 96%, transparent);
   border-color: var(--line);
+}
+
+/* Blur kaca hanya di perangkat ber-mouse; di HP header cukup padat (blur saat scroll = jank). */
+@media (hover: hover) and (pointer: fine) {
+  .site-header[data-solid="true"] {
+    background: color-mix(in srgb, var(--canvas) 88%, transparent);
+    backdrop-filter: blur(14px) saturate(1.2);
+  }
 }
 
 /* Ikon menu: dua garis → silang. */
@@ -412,22 +419,35 @@ p {
   transform: translateY(-4.25px) rotate(-45deg);
 }
 
-/* Kilau menyapu mark di header + bintang berkedip. */
+/* Kilau menyapu mark di header: pita gradien digeser lewat transform (komposit GPU, tanpa repaint tiap frame).
+   Dulu background-position + mix-blend-mode → repaint terus selamanya. */
 .mark-shine {
-  background: linear-gradient(105deg, transparent 35%, rgb(255 255 255 / 0.95) 50%, transparent 65%);
-  background-size: 300% 100%;
-  background-position: 120% 0;
-  mix-blend-mode: overlay;
+  overflow: hidden;
+}
+
+.mark-shine::before {
+  content: "";
+  position: absolute;
+  inset: 0 -100%;
+  background: linear-gradient(105deg, transparent 44%, rgb(255 255 255 / 0.55) 50%, transparent 56%);
+  transform: translateX(-60%);
   animation: shine 5.5s ease-in-out 3s infinite;
+}
+
+/* Layar sentuh: cukup dua kali kilau lalu diam (hemat baterai). */
+@media (hover: none) {
+  .mark-shine::before {
+    animation-iteration-count: 2;
+  }
 }
 
 @keyframes shine {
   0%,
   70% {
-    background-position: 120% 0;
+    transform: translateX(-60%);
   }
   100% {
-    background-position: -40% 0;
+    transform: translateX(60%);
   }
 }
 
@@ -607,7 +627,6 @@ p {
 /* ══ Pernyataan editorial: kata menyala mengikuti scroll (--p 0→1 dari JS) ══ */
 .scrub-word {
   opacity: clamp(0.16, calc(var(--p, 0) * var(--n) * 1.15 - var(--i) + 1), 1);
-  transition: opacity 0.12s linear;
 }
 
 /* ══ Carousel ekosistem (acuan: "Explore our pursuit of perfection") ══ */
@@ -664,6 +683,17 @@ p {
 .group:hover .media-duo::after,
 .group:focus-visible .media-duo::after {
   opacity: 0;
+}
+
+/* Layar sentuh tidak punya hover: tampilkan warna asli produk langsung, tanpa filter + blend (lebih ringan). */
+@media (hover: none) {
+  .media-duo img {
+    filter: none;
+  }
+
+  .media-duo::after {
+    display: none;
+  }
 }
 
 .rail-progress {
@@ -862,7 +892,7 @@ p {
     opacity: 1;
   }
 
-  .mark-shine,
+  .mark-shine::before,
   .twinkle,
   .orbit-spin,
   .scroll-cue::after {

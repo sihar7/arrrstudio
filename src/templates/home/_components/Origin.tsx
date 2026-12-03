@@ -25,8 +25,8 @@ export default function Origin({ t }: { t: Dictionary["origin"] }) {
                 className="parallax-img object-cover"
               />
             </div>
-            <figcaption className="mt-5 flex items-baseline justify-between gap-4">
-              <span className="text-lg font-normal text-ink">{founder.name}</span>
+            <figcaption className="mt-5 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+              <span className="whitespace-nowrap text-lg font-normal text-ink">{founder.name}</span>
               <span className="label text-ink-3">{t.role}</span>
             </figcaption>
           </figure>
@@ -53,9 +53,9 @@ export default function Origin({ t }: { t: Dictionary["origin"] }) {
             <p data-reveal className="label mt-10 text-ink-3">
               {t.stack}
             </p>
-            <ul className="mt-4 flex flex-wrap border-l border-t border-line">
+            <ul className="mt-4 flex flex-wrap gap-2">
               {founder.stack.map((s, i) => (
-                <li key={s} data-reveal style={{ "--i": i } as CSSProperties} className="border-b border-r border-line px-4 py-3 text-sm text-ink">
+                <li key={s} data-reveal style={{ "--i": i } as CSSProperties} className="border border-line px-3.5 py-2.5 text-sm text-ink">
                   {s}
                 </li>
               ))}

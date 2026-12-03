@@ -26,7 +26,10 @@ export default function HeroVideo({ t, lang }: { t: Dictionary["hero"]; lang: st
       if (want && v.paused) v.play().catch(() => setPaused(true));
       else if (!want && !v.paused) v.pause();
     };
-    if (reduce) userPaused.current = true;
+    // Hemat data / jaringan lambat: poster saja, film diputar kalau pengguna menekan play.
+    const conn = (navigator as Navigator & { connection?: { saveData?: boolean; effectiveType?: string } }).connection;
+    const slow = !!conn && (conn.saveData === true || /(^|-)2g|3g/.test(conn.effectiveType ?? ""));
+    if (reduce || slow) userPaused.current = true;
 
     let raf = 0;
     const tick = () => {

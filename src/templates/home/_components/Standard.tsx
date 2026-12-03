@@ -15,7 +15,7 @@ export default function Standard({ t }: { t: Dictionary["standard"] }) {
           <li
             key={item.title}
             style={{ "--i": i } as CSSProperties}
-            className="stack-panel sticky mb-6 grid min-h-[22rem] gap-8 border border-line bg-surface p-6 shadow-[0_-24px_48px_-32px_rgb(3_6_26/0.5)] sm:p-10 lg:grid-cols-[auto_1fr_auto] lg:items-end lg:gap-16 lg:p-14"
+            className="stack-panel mb-4 grid gap-8 border border-line bg-surface p-6 sm:p-10 lg:sticky lg:mb-6 lg:min-h-[22rem] lg:shadow-[0_-24px_48px_-32px_rgb(3_6_26/0.5)] lg:grid-cols-[auto_1fr_auto] lg:items-end lg:gap-16 lg:p-14"
           >
             <span aria-hidden className="display text-[clamp(4.5rem,11vw,9.5rem)] leading-[0.8] text-line-strong">
               {String(i + 1).padStart(2, "0")}
