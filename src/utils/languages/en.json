@@ -1,187 +1,233 @@
 {
   "meta": {
     "title": "ArrrStudio ✦ Roblox & Web Studio",
-    "description": "ArrrStudio builds ready-to-ship Roblox kits, creator tools and custom websites. Founded by Sigit Hardianto in Bandung, Indonesia.",
+    "description": "ArrrStudio builds ready-to-ship Roblox kits, creator tools and custom websites. Founded by Sigit Hardianto (Arrr) in Bandung, Indonesia.",
     "away": "✦ Arrr is waiting for you"
   },
   "nav": {
     "studio": "Studio",
-    "work": "Ecosystem",
-    "origin": "Origin",
-    "standard": "Standard",
-    "catalog": "Catalog",
-    "timeline": "Timeline",
+    "work": "Work",
+    "team": "Team",
+    "craft": "Craft",
+    "contact": "Contact",
+    "cta": "Join Discord",
     "skip": "Skip to content",
     "menu": "Menu",
     "close": "Close",
     "theme": "Toggle light/dark theme",
     "language": "Language",
     "backToTop": "Back to top",
-    "store": "Arrveil.store",
-    "elsewhere": "Elsewhere",
     "home": "ArrrStudio — home"
   },
-  "intro": {
-    "label": "Loading ArrrStudio"
-  },
   "hero": {
-    "eyebrow": "Independent studio · Bandung",
-    "title": ["Systems built", "to ship."],
+    "eyebrow": "Roblox & web studio · Bandung",
+    "title": [
+      "Systems built",
+      "to ship"
+    ],
     "lead": "Roblox game kits, creator tools and custom websites — delivered whole from day one.",
-    "primary": "Explore the ecosystem",
+    "primary": "View work",
     "secondary": "Arrveil.store",
-    "video": "ArrrStudio short film: the A mark assembled from blueprint lines, then Roblox kits, creator tools and web.",
-    "soundOn": "Turn sound on",
-    "soundOff": "Turn sound off",
-    "pause": "Pause video",
-    "play": "Play video",
-    "scroll": "Scroll",
-    "watch": "Watch the film",
-    "filmTitle": "ArrrStudio — 24-second film",
-    "closeFilm": "Close film"
+    "status": [
+      "Open for",
+      "custom orders"
+    ],
+    "who": "Founder",
+    "portraitAlt": "Roblox avatar MyNameIsArrr (sihar777), founder of ArrrStudio, in blue light",
+    "scroll": "Scroll to explore ·"
   },
-  "studio": {
-    "label": "ArrrStudio",
-    "text": "ArrrStudio builds Roblox game kits, tools for creators and custom websites. Every release arrives whole — clean code, curated UI and install docs — so you install it, then publish.",
-    "facts": [
-      { "k": "Founded", "v": "2026" },
-      { "k": "Based in", "v": "Bandung, ID" },
-      { "k": "Team", "v": "Solo developer" },
-      { "k": "Focus", "v": "Roblox kits · Tools · Web" }
-    ]
+  "stats": {
+    "items": [
+      {
+        "value": 2026,
+        "label": [
+          "Year",
+          "founded"
+        ],
+        "suffix": ""
+      },
+      {
+        "value": 18,
+        "label": [
+          "Products",
+          "in catalog"
+        ],
+        "suffix": "+"
+      },
+      {
+        "value": 6,
+        "label": [
+          "Webs",
+          "built by ARR"
+        ],
+        "suffix": ""
+      },
+      {
+        "value": 2,
+        "label": [
+          "People",
+          "on the team"
+        ],
+        "suffix": ""
+      }
+    ],
+    "quote": [
+      "Sometimes, the things that push us",
+      "are the things that",
+      "make us grow."
+    ],
+    "by": "Arrr, founder"
   },
   "work": {
-    "label": "Explore the ecosystem",
-    "title": "Five doors, one studio.",
-    "visit": "Visit",
-    "new": "New",
-    "prev": "Previous",
-    "next": "Next",
+    "title": "Webs built by ARR",
     "items": {
       "databridge": {
-        "name": "ARRR DataBridge",
-        "kind": "DataStore migration",
-        "date": "30 Oct 2026",
-        "text": "Move, verify and inspect Roblox DataStores across universes over the official Open Cloud API — without losing player progress."
+        "name": [
+          "ARRR",
+          "DataBridge"
+        ],
+        "text": "Move and verify Roblox DataStores across universes without losing player progress.",
+        "tags": [
+          "Open Cloud",
+          "Data migration"
+        ]
       },
       "converter": {
-        "name": "ARRR Studio Bypass",
-        "kind": "Creator tool · Web & desktop",
-        "date": "1 Oct 2026",
-        "text": "YouTube or audio files published straight to Roblox, audio & animation spoofing, panoramas to 6-sided skyboxes, background removal and upscaling."
+        "name": [
+          "ARRR Studio",
+          "Bypass"
+        ],
+        "text": "YouTube or audio files published straight to Roblox, plus 6-sided Skyboxes and image tools.",
+        "tags": [
+          "Web & desktop",
+          "Audio"
+        ]
       },
       "store": {
-        "name": "Arrveil.store",
-        "kind": "Marketplace",
-        "date": "Now",
-        "text": "Roblox kits & assets, Robux, game accounts and premium subscriptions. Pay the store's QRIS directly; every order is tracked to proof of delivery."
+        "name": [
+          "Arrveil",
+          ".store"
+        ],
+        "text": "Roblox kits and assets, QRIS checkout, every order tracked to proof of delivery.",
+        "tags": [
+          "Marketplace",
+          "QRIS"
+        ]
+      },
+      "malvor": {
+        "name": [
+          "MALVOR",
+          "FAMS"
+        ],
+        "text": "Fantasy game landing + community panel: MALVOR maps, members and group managed in one place.",
+        "tags": [
+          "Custom order",
+          "Panel"
+        ]
       },
       "license": {
-        "name": "ArrStudio License",
-        "kind": "Kit licensing",
-        "date": "Sep 2026",
-        "text": "Paste the licence key into the kit's Config module; it verifies itself when the Roblox server starts."
+        "name": [
+          "ArrStudio",
+          "License"
+        ],
+        "text": "Kit license keys live in Config and are verified automatically when the Roblox server starts.",
+        "tags": [
+          "Kit license",
+          "API"
+        ]
       },
-      "discord": {
-        "name": "Discord community",
-        "kind": "Community",
-        "date": "Always open",
-        "text": "Release announcements, install support and conversation with fellow Roblox creators."
+      "portfolio": {
+        "name": [
+          "Founder",
+          "Portfolio"
+        ],
+        "text": "Sigit Hardianto's track record — from enterprise web to Roblox systems.",
+        "tags": [
+          "Portfolio",
+          "Next.js"
+        ]
       }
+    },
+    "visit": "Open"
+  },
+  "team": {
+    "title": "The people behind ARR",
+    "arrr": {
+      "role": "Founder & solo developer",
+      "story": "“Arrr” is Sigit Hardianto's in-game name. The systems were built for Arrr's own Roblox games — until other creators asked for them too. One kit became two, then a catalog, and the in-game name came along as it was.",
+      "portfolio": "Portfolio",
+      "github": "GitHub"
+    },
+    "zeze": {
+      "role": "Partner · ARR support system",
+      "text": "The first one beside every idea — from the first sketch to the next release.",
+      "alt": "Roblox avatar MyNameIsZeze (zezzezeoo), Arrr's partner and ARR support system"
+    },
+    "profile": "Roblox profile"
+  },
+  "craft": {
+    "built": {
+      "title": "What we build",
+      "rows": [
+        {
+          "label": "Game system kits",
+          "unit": "kits"
+        },
+        {
+          "label": "UI, tools & effects",
+          "unit": "tools"
+        },
+        {
+          "label": "Webs & creator tools",
+          "unit": "web"
+        },
+        {
+          "label": "Custom orders",
+          "unit": "services"
+        }
+      ]
+    },
+    "stack": {
+      "title": "Daily stack"
+    },
+    "standard": {
+      "title": "Release standard",
+      "hint": "Pick one",
+      "items": [
+        {
+          "title": "Ready to ship",
+          "meta": "Install → publish",
+          "text": "Shipped as a whole, tested system — wired to the DataStore, group and gamepasses you already use."
+        },
+        {
+          "title": "Curated",
+          "meta": "PC · Mobile · Console",
+          "text": "UI built from design tokens, responsive on every device, and every project keeps its own identity."
+        },
+        {
+          "title": "Built to last",
+          "meta": "No leaks",
+          "text": "Connections cleaned up, per-player data guarded — still light after long sessions with many players."
+        }
+      ]
     }
   },
-  "origin": {
-    "label": "Origin",
-    "title": "From an in-game name to a studio name.",
-    "story": [
-      "“Arrr” is the name Sigit Hardianto plays under. There was never a plan to start a studio — the systems were built for his own Roblox games.",
-      "Then other creators needed them too. One kit became two, then a catalog. The in-game name came along as it was, and ArrrStudio was born."
+  "contact": {
+    "title": [
+      "Got an idea",
+      "for your game?"
     ],
-    "quote": "Never meant to make it. Made it anyway.",
-    "role": "Founder & solo developer",
-    "bio": "An enterprise web background — Vue.js, .NET, Laravel — carried into Roblox: modular architecture, safe data, and UI treated as a product.",
-    "stack": "Daily stack",
-    "portfolio": "Portfolio",
-    "github": "GitHub",
-    "photoAlt": "Sigit Hardianto, founder of ArrrStudio"
-  },
-  "standard": {
-    "label": "Standard",
-    "title": "Three promises in every release.",
-    "items": [
-      {
-        "title": "Ready to ship",
-        "text": "Kits ship as whole, tested systems — wired into the DataStore, group ranks, gamepasses and leaderstats you already run. Not loose scripts to assemble yourself.",
-        "meta": "Install → publish"
-      },
-      {
-        "title": "Curated",
-        "text": "UI built on design tokens, responsive on PC and phone, never a template. Every project gets its own visual identity.",
-        "meta": "PC · Mobile · Console"
-      },
-      {
-        "title": "Built to last",
-        "text": "Connections cleaned up, per-player data guarded and server load budgeted from the start — light even in long sessions with full servers.",
-        "meta": "No leaks"
-      }
-    ]
-  },
-  "catalog": {
-    "label": "Catalog",
-    "title": "What's shipped.",
-    "lead": "Part of the catalog. Current prices and stock always live on Arrveil.store.",
-    "groups": {
-      "kits": "Game system kits",
-      "tools": "UI, tools & effects",
-      "services": "Custom work"
-    },
-    "services": ["Websites & company profiles", "Web apps, dashboards & systems", "Mobile apps — Android, iOS, PWA"],
-    "cta": "See everything in the store"
-  },
-  "timeline": {
-    "label": "Timeline",
-    "title": "The journey so far.",
-    "items": [
-      {
-        "when": "2026",
-        "title": "ArrrStudio begins",
-        "text": "With no plan to be a studio, Sigit (“Arrr”) built Roblox kits for his own use — then other creators asked for them."
-      },
-      {
-        "when": "Sep 2026",
-        "title": "Kit licensing",
-        "text": "ClubKit Pro and Summit Kit ship with a licence wired straight into Config."
-      },
-      {
-        "when": "Oct 2026",
-        "title": "ARRR Studio Bypass",
-        "text": "The Roblox creator tool for web & desktop launches at bypass.arrrstudio.com."
-      },
-      {
-        "when": "Oct 2026",
-        "title": "ARRR DataBridge",
-        "text": "Roblox DataStore migration and inspection at databridge.arrrstudio.com, built on the official Open Cloud API."
-      },
-      {
-        "when": "Now",
-        "title": "Arrveil.store",
-        "text": "Kits, tools and digital goods gathered in one marketplace."
-      }
-    ]
-  },
-  "closing": {
-    "eyebrow": "Next step",
-    "title": ["Start at the store.", "Carry on with a licence."],
-    "text": "Pick a kit on Arrveil.store, activate its licence, then publish. Need a website or a custom system? Reach out on Discord.",
-    "store": "Open Arrveil.store",
-    "discord": "Join Discord"
+    "text": "Grab a ready-made kit at Arrveil.store, or order a custom website, system or app. Tell us on Discord.",
+    "cta": "Join Discord",
+    "list": "Contact",
+    "city": "Bandung, Indonesia",
+    "qrTitle": "Scan to the store",
+    "qrText": "Open Arrveil.store on your phone.",
+    "qrAlt": "QR code to Arrveil.store"
   },
   "footer": {
-    "studio": "Studio",
-    "products": "Products",
-    "community": "Community",
-    "join": "Release news lands on Discord first",
     "rights": "All rights reserved.",
-    "by": "Built by"
+    "top": "Back to top",
+    "tagline": "Built in Bandung"
   }
 }

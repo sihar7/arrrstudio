@@ -4,11 +4,11 @@ import { ArrowUp } from "iconoir-react";
 import { useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
 
-// Tombol kotak di pojok kanan bawah: muncul setelah hero terlewati, bingkainya terisi sesuai progres scroll.
+// Tombol bulat kaca di pojok kanan bawah: muncul setelah hero terlewati, cincinnya terisi sesuai progres scroll.
 // Satu listener scroll (rAF), dilepas saat unmount.
 export default function BackToTop({ label }: { label: string }) {
   const [visible, setVisible] = useState(false);
-  const ring = useRef<SVGRectElement>(null);
+  const ring = useRef<SVGCircleElement>(null);
 
   useEffect(() => {
     let raf = 0;
@@ -56,13 +56,12 @@ export default function BackToTop({ label }: { label: string }) {
       tabIndex={visible ? 0 : -1}
       aria-hidden={!visible}
       className={cn(
-        "to-top group fixed bottom-[max(1.25rem,env(safe-area-inset-bottom))] right-4 z-40 grid size-12 cursor-pointer place-items-center bg-surface text-ink shadow-[0_14px_30px_-12px_rgb(3_6_26/0.55)] transition-[opacity,transform,background-color,color] duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] hover:bg-cta hover:text-cta-ink active:scale-90 sm:right-8 lg:right-12",
+        "to-top glass group fixed bottom-[max(1.25rem,env(safe-area-inset-bottom))] right-4 z-40 grid size-12 cursor-pointer place-items-center rounded-full text-ink transition-[opacity,transform,color] duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] hover:text-accent active:scale-90 sm:right-6",
         visible ? "opacity-100" : "pointer-events-none translate-y-6 opacity-0",
       )}
     >
       <svg aria-hidden viewBox="0 0 48 48" className="absolute inset-0 size-full">
-        <rect x="0.5" y="0.5" width="47" height="47" fill="none" stroke="var(--line-strong)" strokeWidth="1" />
-        <rect ref={ring} x="0.5" y="0.5" width="47" height="47" fill="none" stroke="var(--signal)" strokeWidth="1.5" pathLength={1} strokeDasharray="1" strokeDashoffset="1" />
+        <circle ref={ring} cx="24" cy="24" r="22.5" fill="none" stroke="var(--accent)" strokeWidth="1.5" pathLength={1} strokeDasharray="1" strokeDashoffset="1" transform="rotate(-90 24 24)" />
       </svg>
       <ArrowUp aria-hidden width={18} height={18} strokeWidth={1.6} className="relative transition-transform duration-300 group-hover:-translate-y-0.5" />
     </button>

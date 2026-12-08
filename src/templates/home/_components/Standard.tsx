@@ -1,36 +1,54 @@
-import type { CSSProperties } from "react";
-import type { Dictionary } from "@/utils/i18n";
-import SectionLabel from "./SectionLabel";
+"use client";
 
-// Tiga janji sebagai panel lebar yang saling menumpuk saat digulir (sticky), angka besar sebagai jangkar.
-export default function Standard({ t }: { t: Dictionary["standard"] }) {
+import { useState } from "react";
+import type { Dictionary } from "@/utils/i18n";
+import { cn } from "@/lib/utils";
+
+// Kubus kaca berputar dengan tiga janji di sekelilingnya (atas, kiri, kanan). Pilih satu → penjelasannya
+// tampil di bawah kubus. Satu state, tanpa listener tambahan.
+const spots = ["left-1/2 top-0 -translate-x-1/2 items-center text-center", "bottom-6 left-0 items-start text-left", "bottom-6 right-0 items-end text-right"];
+
+export default function Standard({ t }: { t: Dictionary["craft"]["standard"] }) {
+  const [active, setActive] = useState(0);
+  const item = t.items[active];
+
   return (
-    <section id="standard" aria-labelledby="standard-title" className="px-4 py-24 sm:px-8 lg:px-12 lg:py-36">
-      <SectionLabel id="standard">{t.label}</SectionLabel>
-      <h2 id="standard-title" data-reveal className="display mb-14 max-w-[20ch] text-[clamp(1.8rem,4.2vw,3.6rem)]">
-        {t.title}
-      </h2>
-      <ol>
-        {t.items.map((item, i) => (
-          <li
-            key={item.title}
-            style={{ "--i": i } as CSSProperties}
-            className="stack-panel mb-4 grid gap-8 border border-line bg-surface p-6 sm:p-10 lg:sticky lg:mb-6 lg:min-h-[22rem] lg:shadow-[0_-24px_48px_-32px_rgb(3_6_26/0.5)] lg:grid-cols-[auto_1fr_auto] lg:items-end lg:gap-16 lg:p-14"
-          >
-            <span aria-hidden className="display text-[clamp(4.5rem,11vw,9.5rem)] leading-[0.8] text-line-strong">
-              {String(i + 1).padStart(2, "0")}
-            </span>
-            <div className="max-w-[40rem]">
-              <h3 className="display text-[clamp(1.25rem,2.4vw,2rem)] text-ink">{item.title}</h3>
-              <p className="mt-5 text-[16px] leading-relaxed text-ink-2">{item.text}</p>
-            </div>
-            <span className="label flex items-center gap-2 text-signal">
-              <span className="star" />
-              {item.meta}
-            </span>
-          </li>
-        ))}
-      </ol>
-    </section>
+    <div className="mt-4 flex flex-1 flex-col">
+      <div className="relative h-[232px]">
+        <div aria-hidden className="cube-glow absolute left-1/2 top-[54%] size-44 -translate-x-1/2 -translate-y-1/2 rounded-full" />
+        <div aria-hidden className="cube-stage absolute left-1/2 top-[54%] -translate-x-1/2 -translate-y-1/2">
+          <div className="cube" style={{ "--s": "78px" } as React.CSSProperties}>
+            <span />
+            <span />
+            <span />
+            <span />
+            <span />
+            <span />
+          </div>
+        </div>
+        <div role="group" aria-label={t.hint}>
+          {t.items.map((it, i) => (
+            <button
+              key={it.title}
+              type="button"
+              aria-pressed={i === active}
+              onClick={() => setActive(i)}
+              onMouseEnter={() => setActive(i)}
+              onFocus={() => setActive(i)}
+              className={cn("pillar group absolute flex min-h-11 cursor-pointer flex-col justify-center gap-1 px-1", spots[i])}
+            >
+              <span className="flex items-center gap-2 text-[13px] font-medium text-ink">
+                <span className="size-1.5 rounded-full bg-ink-3 group-aria-pressed:bg-accent group-aria-pressed:shadow-[0_0_10px_var(--accent)]" aria-hidden />
+                {it.title}
+              </span>
+              <span className="text-[11.5px] text-ink-3">{it.meta}</span>
+            </button>
+          ))}
+        </div>
+      </div>
+      <p aria-live="polite" className="mt-3 min-h-[4.8em] border-t border-line pt-4 text-[13.5px] leading-relaxed text-ink-2">
+        {item.text}
+      </p>
+    </div>
   );
 }

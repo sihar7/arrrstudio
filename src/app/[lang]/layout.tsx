@@ -7,9 +7,9 @@ import { siteUrl } from "@/Url/Url";
 import RootStateSync from "@/components/shared/RootStateSync";
 import "@/css/globals.css";
 
-// Syncopate = huruf lebar kapital seperti wordmark "ARRR STUDIO"; Lexend = teks baca yang sedikit lebar.
+// Syncopate = huruf lebar kapital seperti wordmark "ARRR STUDIO"; Lexend = teks baca, 200 untuk baris tipis judul hero.
 const syncopate = Syncopate({ variable: "--font-syncopate", subsets: ["latin"], weight: ["400", "700"] });
-const lexend = Lexend({ variable: "--font-lexend", subsets: ["latin"], weight: ["300", "400", "500"] });
+const lexend = Lexend({ variable: "--font-lexend", subsets: ["latin"], weight: ["200", "300", "400", "500"] });
 
 export function generateStaticParams() {
   return locales.map((lang) => ({ lang }));
@@ -40,8 +40,8 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#060b1c" },
-    { media: "(prefers-color-scheme: dark)", color: "#060b1c" },
+    { media: "(prefers-color-scheme: light)", color: "#050a1a" },
+    { media: "(prefers-color-scheme: dark)", color: "#050a1a" },
   ],
 };
 

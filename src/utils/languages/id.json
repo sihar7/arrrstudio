@@ -1,187 +1,233 @@
 {
   "meta": {
     "title": "ArrrStudio ✦ Studio Roblox & Web",
-    "description": "ArrrStudio membangun kit Roblox siap pakai, alat kreator, dan website pesanan. Didirikan oleh Sigit Hardianto di Bandung.",
+    "description": "ArrrStudio membangun kit Roblox siap pakai, alat kreator, dan website pesanan. Didirikan oleh Sigit Hardianto (Arrr) di Bandung.",
     "away": "✦ Arrr menunggumu kembali"
   },
   "nav": {
     "studio": "Studio",
-    "work": "Ekosistem",
-    "origin": "Asal-usul",
-    "standard": "Standar",
-    "catalog": "Katalog",
-    "timeline": "Linimasa",
+    "work": "Karya",
+    "team": "Tim",
+    "craft": "Keahlian",
+    "contact": "Kontak",
+    "cta": "Gabung Discord",
     "skip": "Lewati ke konten",
     "menu": "Menu",
     "close": "Tutup",
     "theme": "Ganti tema terang/gelap",
     "language": "Bahasa",
     "backToTop": "Kembali ke atas",
-    "store": "Arrveil.store",
-    "elsewhere": "Di tempat lain",
     "home": "ArrrStudio — beranda"
   },
-  "intro": {
-    "label": "Memuat ArrrStudio"
-  },
   "hero": {
-    "eyebrow": "Studio independen · Bandung",
-    "title": ["Sistem yang", "siap rilis."],
+    "eyebrow": "Studio Roblox & web · Bandung",
+    "title": [
+      "Sistem yang",
+      "siap rilis"
+    ],
     "lead": "Kit game Roblox, alat kreator, dan website pesanan — dikirim utuh sejak hari pertama.",
-    "primary": "Jelajahi ekosistem",
+    "primary": "Lihat karya",
     "secondary": "Arrveil.store",
-    "video": "Film pendek ArrrStudio: logo A dirakit dari garis cetak biru, lalu kit Roblox, alat kreator, dan web.",
-    "soundOn": "Nyalakan suara",
-    "soundOff": "Matikan suara",
-    "pause": "Jeda video",
-    "play": "Putar video",
-    "scroll": "Gulir",
-    "watch": "Tonton film",
-    "filmTitle": "ArrrStudio — film 24 detik",
-    "closeFilm": "Tutup film"
+    "status": [
+      "Menerima",
+      "pesanan khusus"
+    ],
+    "who": "Pendiri",
+    "portraitAlt": "Avatar Roblox MyNameIsArrr (sihar777), pendiri ArrrStudio, dalam cahaya biru",
+    "scroll": "Gulir untuk menjelajah ·"
   },
-  "studio": {
-    "label": "ArrrStudio",
-    "text": "ArrrStudio membangun kit game Roblox, alat untuk kreator, dan website pesanan. Setiap rilis datang utuh — kode yang rapi, UI yang dikurasi, dan dokumentasi pemasangan — jadi kamu cukup memasang, lalu publish.",
-    "facts": [
-      { "k": "Didirikan", "v": "2026" },
-      { "k": "Basis", "v": "Bandung, ID" },
-      { "k": "Tim", "v": "Solo developer" },
-      { "k": "Fokus", "v": "Kit Roblox · Alat · Web" }
-    ]
+  "stats": {
+    "items": [
+      {
+        "value": 2026,
+        "label": [
+          "Tahun",
+          "berdiri"
+        ],
+        "suffix": ""
+      },
+      {
+        "value": 18,
+        "label": [
+          "Produk",
+          "di katalog"
+        ],
+        "suffix": "+"
+      },
+      {
+        "value": 6,
+        "label": [
+          "Web",
+          "buatan ARR"
+        ],
+        "suffix": ""
+      },
+      {
+        "value": 2,
+        "label": [
+          "Orang",
+          "di tim"
+        ],
+        "suffix": ""
+      }
+    ],
+    "quote": [
+      "Terkadang, sesuatu yang mendesak",
+      "adalah hal yang",
+      "membuat kita berkembang."
+    ],
+    "by": "Arrr, pendiri"
   },
   "work": {
-    "label": "Jelajahi ekosistem",
-    "title": "Lima pintu, satu studio.",
-    "visit": "Kunjungi",
-    "new": "Baru",
-    "prev": "Sebelumnya",
-    "next": "Berikutnya",
+    "title": "Web buatan ARR",
     "items": {
       "databridge": {
-        "name": "ARRR DataBridge",
-        "kind": "Migrasi DataStore",
-        "date": "30 Okt 2026",
-        "text": "Pindahkan, verifikasi, dan inspeksi DataStore Roblox antar-universe lewat Open Cloud API resmi — tanpa kehilangan progres pemain."
+        "name": [
+          "ARRR",
+          "DataBridge"
+        ],
+        "text": "Pindahkan & verifikasi DataStore Roblox antar-universe tanpa kehilangan progres pemain.",
+        "tags": [
+          "Open Cloud",
+          "Migrasi data"
+        ]
       },
       "converter": {
-        "name": "ARRR Studio Bypass",
-        "kind": "Alat kreator · Web & desktop",
-        "date": "1 Okt 2026",
-        "text": "YouTube atau file audio langsung terbit ke Roblox, spoof audio & animasi, panorama jadi Skybox 6 sisi, hapus background, dan upscale."
+        "name": [
+          "ARRR Studio",
+          "Bypass"
+        ],
+        "text": "YouTube atau file audio langsung terbit ke Roblox, plus Skybox 6 sisi & alat gambar.",
+        "tags": [
+          "Web & desktop",
+          "Audio"
+        ]
       },
       "store": {
-        "name": "Arrveil.store",
-        "kind": "Marketplace",
-        "date": "Sekarang",
-        "text": "Kit & aset Roblox, Robux, akun game, dan langganan premium. Bayar ke QRIS toko, setiap pesanan terlacak sampai bukti pengiriman."
+        "name": [
+          "Arrveil",
+          ".store"
+        ],
+        "text": "Kit & aset Roblox, bayar QRIS, setiap pesanan terlacak sampai bukti kirim.",
+        "tags": [
+          "Marketplace",
+          "QRIS"
+        ]
+      },
+      "malvor": {
+        "name": [
+          "MALVOR",
+          "FAMS"
+        ],
+        "text": "Landing game fantasi + panel komunitas: map, anggota, dan grup MALVOR dikelola dari satu tempat.",
+        "tags": [
+          "Pesanan khusus",
+          "Panel"
+        ]
       },
       "license": {
-        "name": "ArrStudio License",
-        "kind": "Lisensi kit",
-        "date": "Sep 2026",
-        "text": "Kunci lisensi ditempel di modul Config kit, lalu diverifikasi otomatis saat server Roblox menyala."
+        "name": [
+          "ArrStudio",
+          "License"
+        ],
+        "text": "Kunci lisensi kit ditempel di Config, lalu diverifikasi otomatis saat server Roblox menyala.",
+        "tags": [
+          "Lisensi kit",
+          "API"
+        ]
       },
-      "discord": {
-        "name": "Komunitas Discord",
-        "kind": "Komunitas",
-        "date": "Selalu buka",
-        "text": "Pengumuman rilis, bantuan pemasangan, dan diskusi sesama kreator Roblox."
+      "portfolio": {
+        "name": [
+          "Portofolio",
+          "Pendiri"
+        ],
+        "text": "Rekam jejak Sigit Hardianto — dari web enterprise sampai sistem Roblox.",
+        "tags": [
+          "Portofolio",
+          "Next.js"
+        ]
       }
+    },
+    "visit": "Buka"
+  },
+  "team": {
+    "title": "Orang di balik ARR",
+    "arrr": {
+      "role": "Pendiri & solo developer",
+      "story": "“Arrr” adalah nama Sigit Hardianto di dalam game. Sistem-sistemnya dibangun untuk dipakai sendiri di Roblox — sampai kreator lain ikut memintanya. Satu kit jadi dua, lalu jadi katalog, dan nama di game itu dibawa apa adanya.",
+      "portfolio": "Portofolio",
+      "github": "GitHub"
+    },
+    "zeze": {
+      "role": "Pasangan · Support system ARR",
+      "text": "Orang pertama yang menemani setiap ide — dari coretan awal sampai rilis berikutnya.",
+      "alt": "Avatar Roblox MyNameIsZeze (zezzezeoo), pasangan Arrr dan support system ARR"
+    },
+    "profile": "Profil Roblox"
+  },
+  "craft": {
+    "built": {
+      "title": "Yang dibangun",
+      "rows": [
+        {
+          "label": "Kit sistem game",
+          "unit": "kit"
+        },
+        {
+          "label": "UI, alat & efek",
+          "unit": "alat"
+        },
+        {
+          "label": "Web & alat kreator",
+          "unit": "web"
+        },
+        {
+          "label": "Pesanan khusus",
+          "unit": "layanan"
+        }
+      ]
+    },
+    "stack": {
+      "title": "Teknologi harian"
+    },
+    "standard": {
+      "title": "Standar rilis",
+      "hint": "Pilih salah satu",
+      "items": [
+        {
+          "title": "Siap rilis",
+          "meta": "Pasang → publish",
+          "text": "Dikirim sebagai sistem utuh yang sudah diuji — terhubung ke DataStore, grup, dan gamepass yang sudah kamu pakai."
+        },
+        {
+          "title": "Dikurasi",
+          "meta": "PC · HP · Konsol",
+          "text": "UI dari token desain, responsif di semua perangkat, dan tiap proyek punya identitasnya sendiri."
+        },
+        {
+          "title": "Tahan lama",
+          "meta": "Tanpa leak",
+          "text": "Koneksi dibersihkan, data per pemain dijaga — tetap ringan walau dimainkan lama oleh banyak pemain."
+        }
+      ]
     }
   },
-  "origin": {
-    "label": "Asal-usul",
-    "title": "Dari nama di game, jadi nama studio.",
-    "story": [
-      "“Arrr” adalah nama yang dipakai Sigit Hardianto di dalam game. Awalnya tidak pernah ada niat membuat studio — sistem-sistem itu dibangun untuk dipakai sendiri di Roblox.",
-      "Ternyata kreator lain membutuhkannya juga. Satu kit menjadi dua, lalu menjadi katalog. Nama di game itu dibawa apa adanya, dan lahirlah ArrrStudio."
+  "contact": {
+    "title": [
+      "Punya ide",
+      "untuk game-mu?"
     ],
-    "quote": "Awalnya tidak berniat membuat. Pada akhirnya, tetap membuat.",
-    "role": "Pendiri & solo developer",
-    "bio": "Latar web enterprise — Vue.js, .NET, Laravel — dibawa ke Roblox: arsitektur modular, data yang aman, dan UI yang diperlakukan sebagai produk.",
-    "stack": "Teknologi harian",
-    "portfolio": "Portofolio",
-    "github": "GitHub",
-    "photoAlt": "Sigit Hardianto, pendiri ArrrStudio"
-  },
-  "standard": {
-    "label": "Standar",
-    "title": "Tiga janji di setiap rilis.",
-    "items": [
-      {
-        "title": "Siap rilis",
-        "text": "Kit dikirim sebagai sistem utuh yang sudah diuji — terhubung ke DataStore, rank grup, gamepass, dan leaderstats yang sudah kamu pakai. Bukan potongan skrip untuk dirakit sendiri.",
-        "meta": "Pasang → publish"
-      },
-      {
-        "title": "Dikurasi",
-        "text": "UI dirancang dengan token desain, responsif di PC dan HP, tanpa tampilan template. Setiap proyek punya identitas visualnya sendiri.",
-        "meta": "PC · HP · Konsol"
-      },
-      {
-        "title": "Tahan lama",
-        "text": "Koneksi dibersihkan, data per pemain dijaga, dan beban server dihitung sejak awal — tetap ringan walau dimainkan lama oleh banyak pemain.",
-        "meta": "Tanpa leak"
-      }
-    ]
-  },
-  "catalog": {
-    "label": "Katalog",
-    "title": "Yang sudah dirilis.",
-    "lead": "Sebagian produk di katalog. Harga dan stok terbaru selalu ada di Arrveil.store.",
-    "groups": {
-      "kits": "Kit sistem game",
-      "tools": "UI, alat & efek",
-      "services": "Pesanan khusus"
-    },
-    "services": ["Website & company profile", "Web app, dashboard & sistem", "Aplikasi mobile — Android, iOS, PWA"],
-    "cta": "Lihat semua di toko"
-  },
-  "timeline": {
-    "label": "Linimasa",
-    "title": "Perjalanan sejauh ini.",
-    "items": [
-      {
-        "when": "2026",
-        "title": "ArrrStudio berdiri",
-        "text": "Tanpa niat menjadi studio, Sigit (“Arrr”) membangun kit Roblox untuk dipakai sendiri — lalu kreator lain ikut memintanya."
-      },
-      {
-        "when": "Sep 2026",
-        "title": "Sistem lisensi kit",
-        "text": "ClubKit Pro dan Summit Kit dirilis dengan lisensi yang terpasang langsung di Config."
-      },
-      {
-        "when": "Okt 2026",
-        "title": "ARRR Studio Bypass",
-        "text": "Alat kreator Roblox web & desktop diluncurkan di bypass.arrrstudio.com."
-      },
-      {
-        "when": "Okt 2026",
-        "title": "ARRR DataBridge",
-        "text": "Migrasi dan inspeksi DataStore Roblox di databridge.arrrstudio.com, di atas Open Cloud API resmi."
-      },
-      {
-        "when": "Sekarang",
-        "title": "Arrveil.store",
-        "text": "Katalog kit, alat, dan produk digital dikumpulkan dalam satu marketplace."
-      }
-    ]
-  },
-  "closing": {
-    "eyebrow": "Langkah berikutnya",
-    "title": ["Mulai dari toko.", "Lanjut dengan lisensi."],
-    "text": "Pilih kit di Arrveil.store, aktifkan lisensinya, lalu publish. Butuh website atau sistem khusus? Hubungi lewat Discord.",
-    "store": "Buka Arrveil.store",
-    "discord": "Gabung Discord"
+    "text": "Ambil kit siap pakai di Arrveil.store, atau pesan website, sistem, dan aplikasi khusus. Ceritakan lewat Discord.",
+    "cta": "Gabung Discord",
+    "list": "Kontak",
+    "city": "Bandung, Indonesia",
+    "qrTitle": "Pindai ke toko",
+    "qrText": "Buka Arrveil.store dari HP-mu.",
+    "qrAlt": "Kode QR ke Arrveil.store"
   },
   "footer": {
-    "studio": "Studio",
-    "products": "Produk",
-    "community": "Komunitas",
-    "join": "Kabar rilis pertama kali ada di Discord",
     "rights": "Hak cipta dilindungi.",
-    "by": "Dibangun oleh"
+    "top": "Kembali ke atas",
+    "tagline": "Dibangun di Bandung"
   }
 }

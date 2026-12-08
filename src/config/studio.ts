@@ -5,17 +5,6 @@ export const Studio = {
   mark: { src: "/brand/arrr-a.webp", width: 599, height: 422 },
   lockup: { src: "/brand/arrr-lockup.webp", width: 821, height: 591 },
   wordmark: { src: "/brand/arrr-wordmark.webp", width: 821, height: 120 },
-  // Film hero (dibuat dari skrip di scripts/film). Poster = frame pertama yang terbaca.
-  // hero = versi ambient tanpa tipografi (latar judul); full = film lengkap bertulisan di pemutar "Tonton film".
-  // Keduanya membawa narasi suara perempuan sesuai bahasa halaman (id: Gadis, en: Ava).
-  film: {
-    src: (lang: string) => `/film/arrrstudio-hero-${lang}.mp4`,
-    mobile: (lang: string) => `/film/arrrstudio-hero-${lang}-720.mp4`,
-    full: (lang: string) => `/film/arrrstudio-film-${lang}.mp4`,
-    poster: "/film/poster.webp",
-    fullPoster: "/film/film-poster.webp",
-    closing: "/film/closing.webp",
-  },
   foundedYear: 2026,
   city: "Bandung",
   country: "ID",
@@ -61,14 +50,27 @@ export const Catalog: CatalogGroup[] = [
   },
 ];
 
-export type WorkId = "databridge" | "converter" | "store" | "license" | "discord";
-export type Work = { id: WorkId; href: "databridge" | "converter" | "store" | "license" | "discord"; image?: string; isNew?: boolean };
+// Tim inti. Avatar = render Roblox asli akun masing-masing (diproses jadi potret sinematik di public/nova).
+export const Team = {
+  arrr: { display: "MyNameIsArrr", username: "sihar777", userId: 8557389905, head: "/nova/head-arrr.webp", portrait: "/nova/hero-arrr.webp" },
+  zeze: { display: "MyNameIsZeze", username: "zezzezeoo", userId: 9162728430, head: "/nova/head-zeze.webp", portrait: "/nova/team-zeze.webp" },
+} as const;
 
-// Isi carousel Ekosistem (terbaru dulu). Gambar = tangkapan layar asli produk di public/work.
+export const robloxProfile = (userId: number) => `https://www.roblox.com/users/${userId}/profile`;
+
+export type WorkId = "databridge" | "converter" | "store" | "license" | "malvor" | "portfolio";
+export type Work = { id: WorkId; href: "databridge" | "converter" | "store" | "license" | "malvorFams" | "founderPortfolio"; image: string };
+
+// Semua web buatan ARR (terbaru dulu). Visual = render sinematik di public/nova.
 export const Works: Work[] = [
-  { id: "databridge", href: "databridge", image: "/work/databridge.webp", isNew: true },
-  { id: "converter", href: "converter", image: "/work/bypass.webp" },
-  { id: "store", href: "store", image: "/work/store.webp" },
-  { id: "license", href: "license", image: "/work/license.webp" },
-  { id: "discord", href: "discord" },
+  { id: "databridge", href: "databridge", image: "/nova/work-databridge.webp" },
+  { id: "converter", href: "converter", image: "/nova/work-bypass.webp" },
+  { id: "store", href: "store", image: "/nova/work-store.webp" },
+  { id: "malvor", href: "malvorFams", image: "/nova/work-malvor.webp" },
+  { id: "license", href: "license", image: "/nova/work-license.webp" },
+  { id: "portfolio", href: "founderPortfolio", image: "/nova/work-portfolio.webp" },
 ];
+
+// Jumlah di panel "Yang dibangun" dihitung dari data nyata, bukan persen karangan.
+export const Services = ["web", "webapp", "mobile"] as const;
+export const WebTools = ["converter", "databridge", "store", "license", "malvor", "portfolio"] as const;

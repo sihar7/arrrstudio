@@ -4,6 +4,7 @@ export const Url = {
   license: "https://arrstudioweb.vercel.app/en",
   converter: "https://bypass.arrrstudio.com",
   databridge: "https://databridge.arrrstudio.com",
+  malvorFams: "https://malvor-fams.up.railway.app",
   discord: "https://discord.gg/mtn3YmwjV",
   founderPortfolio: "https://portfolio-founder.arrrstudio.com/",
   founderGithub: "https://github.com/sihar7",
